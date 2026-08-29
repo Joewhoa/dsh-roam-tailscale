@@ -1,0 +1,14 @@
+﻿{
+  "name": "dsh-roam-tailscale",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "DSH 远程控制台 Tailscale 版：免域名，经 Tailscale 访问本机 DeepSeek Harness（响应式网页 + 桥接）",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "smoke:dsh": "node scripts/smoke-dsh.js",
+    "start": "node src/index.js"
+  }
+}
